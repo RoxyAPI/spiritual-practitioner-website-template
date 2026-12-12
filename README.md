@@ -8,6 +8,7 @@
 
 > The white label website for astrologers, tarot readers, numerologists, and human design practitioners, and you own every line of it. Your visitors can pull a **free birth chart**, a **three card tarot spread**, a **daily horoscope**, a **compatibility score**, a **life path number**, and a **full human design bodygraph**, on your site, under your name. Booking, prices, testimonials, and a blog come with it. You edit one file and replace one photo. No page builder, no monthly website subscription, no lock-in.
 
+[![Build with AI](https://img.shields.io/badge/Build_with_AI-Open_in_your_builder-14b8a6?style=for-the-badge)](https://roxyapi.com/templates/spiritual-practitioner-website-template#builders)
 [![Get API Key](https://img.shields.io/badge/Get_API_Key-RoxyAPI-14b8a6?style=for-the-badge&logo=key&logoColor=white)](https://roxyapi.com/pricing)
 [![Try the API live](https://img.shields.io/badge/Try_API_Live-Free_in_browser-22c55e?style=for-the-badge&logo=swagger&logoColor=white)](https://roxyapi.com/api-reference)
 [![Methodology](https://img.shields.io/badge/Methodology-NASA_JPL_verified-f59e0b?style=for-the-badge&logo=nasa&logoColor=white)](https://roxyapi.com/methodology)
