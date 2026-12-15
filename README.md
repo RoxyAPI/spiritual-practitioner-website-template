@@ -16,6 +16,8 @@
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 [![Deploy with Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/new/clone?repository-url=https://github.com/RoxyAPI/spiritual-practitioner-website-template&env=ROXY_API_KEY&envDescription=RoxyAPI%20key%20for%20the%20free%20readings&envLink=https://roxyapi.com/pricing)
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 **Copy it. Change your name and prices. Publish. About an hour, and you never touch code.**
 
 ### 🔮 What makes this different
@@ -135,7 +137,7 @@ Full field-by-field reference: [`docs/config.md`](docs/config.md). Colours: [`do
 
 The free readings (birth chart, tarot, and the rest) are what make visitors stay and book. They need a key:
 
-1. Get one at [roxyapi.com/pricing](https://roxyapi.com/pricing). One key covers every reading on the site.
+1. Get one at [roxyapi.com/pricing](https://roxyapi.com/pricing), or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key covers every reading on the site.
 2. In Vercel, open your project, go to **Settings**, then **Environment Variables**.
 3. Add a variable named `ROXY_API_KEY` and paste the key as its value.
 4. Go to **Deployments** and click **Redeploy**.
